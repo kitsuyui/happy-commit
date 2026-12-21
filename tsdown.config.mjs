@@ -29,14 +29,17 @@ export default defineConfig({
       },
     }),
   ],
-  noExternal: [
-    '@actions/core',
-    '@actions/github',
-    '@octokit/action',
-    '@octokit/core',
-    '@octokit/types',
-    'ajv',
-    'mustache',
-  ],
+  deps: {
+    alwaysBundle: [
+      '@actions/core',
+      '@actions/github',
+      '@octokit/action',
+      '@octokit/core',
+      '@octokit/types',
+      'ajv',
+      'mustache',
+    ],
+    dts: { neverBundle: ['ajv'] },
+  },
   inlineOnly: false,
 })
