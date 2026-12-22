@@ -1,2 +1,1 @@
-import{r as e}from"./chunk-Bwx8J3ba.mjs";import{t}from"./ajv-D9Fc_DUI.mjs";const n=new(e(t())).default().compile({$schema:`http://json-schema.org/draft-07/schema#`,items:{additionalProperties:!1,properties:{kind:{enum:[`commit`,`pr`],type:`string`},message:{type:`string`},rule:{type:`string`}},required:[`kind`,`rule`,`message`],type:`object`},type:`array`});export{n as validateRules};
-//# sourceMappingURL=validate.mjs.map
+export{t as validateRules}from"./validate-0735ca62.mjs";
