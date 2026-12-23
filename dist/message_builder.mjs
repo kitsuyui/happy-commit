@@ -1,1 +1,1 @@
-export{t as CustomMessageBuilder}from"./message_builder-4ff3b0fd.mjs";import"./rules.mjs";
+export{CustomMessageBuilder}from"./message_builder-4ff3b0fd.mjs";import"./rules.mjs";
