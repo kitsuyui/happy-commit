@@ -1,1 +1,1 @@
-export{t as validateRules}from"./validate-0735ca62.mjs";
+export{validateRules}from"./validate-0735ca62.mjs";
