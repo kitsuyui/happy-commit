@@ -11,7 +11,7 @@
     "@actions/core": "^3.0.1",
     "@actions/github": "^9.1.1",
     "@octokit/action": "^8.0.4",
-    "ajv": "^8.20.0",
+    "ajv": "^8.21.0",
     "mustache": "^4.2.0"
   },
   "name": "happy-commit",
@@ -21,8 +21,8 @@
   "author": "kitsuyui <kitsuyui@kitsuyui.com>",
   "license": "MIT",
   "devDependencies": {
-    "@biomejs/biome": "^2.6.11",
-    "@swc/core": "^1.16.31",
+    "@biomejs/biome": "^2.6.12",
+    "@swc/core": "^1.16.32",
     "@types/mustache": "^4.2.6",
     "@types/node": "^24",
     "@vitest/coverage-v8": "^5.1.2",
